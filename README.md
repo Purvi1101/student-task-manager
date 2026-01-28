@@ -6,19 +6,40 @@ Student Task Manager is a simple full-stack web application that allows users to
 ## 2. Setup Instructions
 
 ### Prerequisites
-- Java 21 
+- Java 21 or compatible
 - IntelliJ IDEA
+- Maven (comes bundled with IntelliJ)
+- Any modern web browser
+
+### Backend Dependencies
+The project uses the following Spring Boot dependency:
+- spring-boot-starter-web (for building REST APIs)
+
+All required dependencies are already defined in the `pom.xml` file.  
+No additional dependency installation is required.
 
 ### Steps to Run the Project
-1. Download the project from GitHub and open it in **IntelliJ IDEA**.
 
-2. Run the backend:
+1. Open the project in **IntelliJ IDEA**.
+
+2. Let Maven download dependencies automatically  
+   (This happens on first project load. Internet connection required.)
+
+3. Run the Spring Boot application:
    - Open `TaskmanagerApplication.java`
-   - Click the **Run** button in IntelliJ IDEA.
+   - Click the **Run** button
+     
+4. Open the application in a web browser:
+   http://localhost:8080/index.html
 
-3. Open the application in a browser:
-http://localhost:8080/index.html
+5. Add tasks using the UI:
 
+- Type a task in the input box
+- Click Add Task
+- Tasks will appear below without page refresh
+
+6. (Verification) Check backend API output:
+   http://localhost:8080/tasks
 
 ## 3. The Logic (How I Thought)
 
